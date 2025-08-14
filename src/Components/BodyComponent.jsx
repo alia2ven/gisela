@@ -11,54 +11,119 @@ function BodyComponent() {
   return (
 <>
 {/* Imagen de Fondo para toda la pagina*/}
-<div class="bg-[url('/img/fondo3.png')] bg-cover bg-center bg-no-repeat h-screen">
+<div className="bg-[url('/img/fondo5.png')] bg-cover bg-center bg-no-repeat h-screen">
   {/* Contenido de la página */}
 
 
 
 
-<div className="mx-auto max-w-x py-32  ">
+<div className="mx-auto max-w-x   ">
+
+
+<section className="relative bg-gradient-to-r   overflow-hidden">
+      <div className="container mx-auto px-4 ">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <div className="mb-4 ">
+              <span className="bg-blue-600 text-white px-1 py-1 rounded-full text-sm font-semibold top-4 ">
+                ¡NUEVA COLECCIÓN!
+              </span>
+            </div>
+            <h1 className="text-4xl lg:text-6xl font-bold text-blue-900 mb-6 leading-tight">
+              Las Mejores
+              <span className="block text-pink-600">Fragancias</span>
+              de Mallorca
+            </h1>
+            <p className="text-xl text-white mb-8 leading-relaxed">
+              Descubre nuestra exclusiva selección de perfumes originales con 
+              <strong className="text-blue-600"> envío gratis a toda la isla</strong>
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4">
 
 
 
-<div className="flex justify-center overflow-hidden p-4 ">
 
 
-  <img
-    alt="avatar"
+
+              <button className="from-bg-blue-200 to bg-pink-600 text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-blue-700 transition-all duration-300 shadow-lg">
+                Ver Ofertas del Día
+              </button>
+              <button className="border-2 border-pink-600 text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-blue-600 hover:text-white transition-all duration-300">
+                Catálogo Completo
+              </button>
+            </div>
+          </div>
+
+
+<div className="relative flex justify-end">
+  {/* Primer div - imagen de fondo */}
+  <div className="relative">
+  <a href="/tu-pagina-de-destino">
+    <img 
+      src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=500&h=600&fit=crop" 
+      alt="Perfumes Premium"
+       className="rounded-2xl shadow-2xl h-50 w-40 
+               transition duration-300 ease-in-out 
+               hover:opacity-80 hover:scale-105"
+    />
+
+    </a>
+    <div className="absolute -top-4 -right-4 bg-red-500 text-white p-3 rounded-full">
+      <span className="font-bold">-30%</span>
+    </div>
+  </div>
+
+
+  <div className="relative">
+  <a href="/tu-pagina-de-destino">
+    <img 
+       src="./assets/p2.png" 
+      alt="Perfumes Premium"
+      className="rounded-2xl shadow-2xl h-50 w-40 
+               transition duration-300 ease-in-out 
+               hover:opacity-80 hover:scale-105"
+    />
+    </a>
+    <div className="absolute -top-4 -right-4 bg-red-500 text-white p-3 rounded-full">
+      <span className="font-bold">-30%</span>
+    </div>
+  </div>
+
+
+
+
+
+
+  {/* Segundo div - imagen superpuesta */}
   
-    className="inline-block size-45 rounded-full ring-2 ring-red shadow-xl/60 transition delay-400 duration-500 ease-in-out transform hover:rotate-45  "
-  src={avatar} />
+  <div className="absolute top-8 -left-2 z-10" >
+<a href="/tu-pagina-de-destino">
+  <img
+    src="./assets/p1.png"
+    alt="Perfumes Premium"
+    className="rounded-2xl shadow-2xl h-50 w-40 
+               transition duration-300 ease-in-out 
+               hover:opacity-80 hover:scale-105" // <-- AQUÍ ESTÁ LA MAGIA
+  />
+</a>
 
-{/* Esto es el pulso que titila */}
-  <span class="relative flex size-3">
-    <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-400 opacity-75"></span> 
-    <span class="relative inline-flex size-3 rounded-full bg-sky-500"></span></span>
+    <div className="absolute -top-4 -right-4 bg-red-500 text-white p-3 rounded-full">
+      <span className="font-bold">-30%</span>
+    </div>
+
+  </div>
+
 </div>
 
 
 
-<div className="text-center">
-            <h1 className="text-5xl font-semibold tracking-tight text-balance text-white ">
-              Javier Viloria Olmos
-            </h1>
-            <p className="mt-8   text-pretty text-white ">
-              Anim aute id magna aliqua ad ad non deserunt sunt. Qui irure qui lorem cupidatat commodo. Elit sunt amet
-              fugiat veniam occaecat.
-            </p>
-            
-            <div className="mt-10 flex items-center justify-center gap-x-6">
-              <a
-                href="#"
-                className="rounded-md bg-indigo-600 px-3.5 py-2.5 text-sm font-semibold text-white shadow-xs hover:bg-indigo-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
-              >
-                Get started
-              </a>
-              <a href="#" className="text-sm/6 font-semibold text-gray-900">
-                Learn more <span aria-hidden="true">→</span>
-              </a>
-            </div>
-            </div>
+
+
+
+
+        </div>
+      </div>
+    </section>
        
  
         <div

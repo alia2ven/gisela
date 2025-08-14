@@ -3,29 +3,33 @@
 import React from 'react'
 import BodyComponent from '../Components/BodyComponent'
 import HeaderComponent from '../Components/HeaderComponent'
-import SmallHeaderComponent from '../Components/SmallHeaderComponent'
-import AvatarComponent from '../Components/AvatarComponent'
-import BienvenidaComponent from '../Components/BienvenidaComponent'
-import TimelineComponent from '../Components/TimelineComponent'
-import WKEtimelineComponent from '../Components/WKEtimelineComponent'
-import BarskillsComponent from '../Components/BarskillsComponent'
-import PortafolioComponent from '../Components/PortafolioComponent'
-import ContactfooterComponent from '../Components/ContactfooterComponent'
+import Bannerofertas from '../Components/Banners/BannerofertasComponent.jsx';
+import Bannercartas from '../Components/Banners/BannercartasComponent.jsx';
+import CategoriasComponent from '../Components/CategoriasComponent.jsx';
+import ServiciosComponent from '../Components/ServiciosComponent.jsx';
+import ProductosComponent from '../Components/ProductosComponent.jsx';
+import SuscripcionesComponent from '../Components/SuscripcionesComponent.jsx';
+import TiendasComponent from '../Components/TiendasComponent.jsx';
+
 function Home() {
   return (
     <div>
-      <SmallHeaderComponent /> 
+      <Bannerofertas />
+ <HeaderComponent />
+
+ {/*<Bannercartas />*/} 
+
     {/*<AvatarComponent />  */}
       <BodyComponent />
-      {/*<HeaderComponent /> */}
-       <BienvenidaComponent />
-       <TimelineComponent />
-      
-<WKEtimelineComponent />
-<BarskillsComponent />
-<PortafolioComponent />
-<ContactfooterComponent />
-           </div>
+
+      <CategoriasComponent />
+      <ServiciosComponent />
+      <ProductosComponent />
+      <SuscripcionesComponent />
+      <TiendasComponent />
+
+
+                 </div>
   )
 }
 
