@@ -1,7 +1,10 @@
 
 import React from 'react'
 
-import avatar from "/assets/avatar.jpg"
+import { useState, useEffect } from 'react';
+
+
+
 
 
 function BodyComponent() {
@@ -39,11 +42,6 @@ function BodyComponent() {
               <strong className="text-blue-600"> envío gratis a toda la isla</strong>
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
-
-
-
-
-
 
               <button className="from-bg-blue-200 to bg-pink-600 text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-blue-700 transition-all duration-300 shadow-lg">
                 Ver Ofertas del Día
